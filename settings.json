@@ -27,15 +27,17 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
-      "repeat": true,
-      "repeat-delay": 120,
-      "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
-      ]
-    },
+  "enabled": true,
+  "repeat": true,
+  "repeat-delay": 600,
+  "messages": [
+    "§b§lLEDIXCRAFT §8» §fMinecraft olamidagi eng zo'r yangiliklar va kontentlar! 🔥",
+    "§b§lTELEGRAM §8» §fLedixcraft yangiliklarini o'tkazib yuborma! §bTelegram kanalimizga qo'shil! 🚀",
+    "§b§lYOUTUBE §8» §fBizni YouTube'da kuzatib boring! §c@ledixcraft_uz §f❤️",
+    "§b§lLEDIXCRAFT §8» §fMinecraft, sarguzashtlar va qiziqarli videolar! Biz bilan qol! 😎",
+    "§b§lYOUTUBE §8» §fObuna bo'lishni unutmang! §c@ledixcraft_uz §f🔥"
+  ]
+},
     "chat-log": true,
     "auto-reconnect": true,
     "auto-reconnect-delay": 2000,
