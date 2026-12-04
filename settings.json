@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "ledixcraftmc.aternos.me,
+    "ip": "ledixcraftmc.aternos.me",
     "port": 27439,
     "version": "",
     "try-creative": false
