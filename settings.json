@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Ledixcraft Help Bot",
   "bot-account": {
     "username": "imgonnacream",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "ledixcraftmc.aternos.me,
+    "port": 27439,
     "version": "",
     "try-creative": false
   },
