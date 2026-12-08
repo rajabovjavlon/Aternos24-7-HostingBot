@@ -29,7 +29,7 @@
     "chat-messages": {
   "enabled": true,
   "repeat": true,
-  "repeat-delay": 600,
+  "repeat-delay": 60,
   "messages": [
     "§b§lLEDIXCRAFT §8» §fMinecraft olamidagi eng zo'r yangiliklar va kontentlar! 🔥",
     "§b§lTELEGRAM §8» §fLedixcraft yangiliklarini o'tkazib yuborma! §bTelegram kanalimizga qo'shil! 🚀",
